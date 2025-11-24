@@ -1,0 +1,8 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Small utility to keep content centered and pleasant */
+body {
+  @apply bg-white text-slate-800;
+}

@@ -1,0 +1,1 @@
+Place your images in this folder and import them into the Hero component. Example: import heroImg from '../assets/your-image.jpg'

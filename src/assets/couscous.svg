@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600">
+  <rect width="100%" height="100%" fill="#f8fafc"/>
+  <g transform="translate(80,60)">
+    <rect x="40" y="260" rx="28" ry="28" width="520" height="160" fill="#fde68a"/>
+    <ellipse cx="300" cy="260" rx="200" ry="60" fill="#f59e0b"/>
+    <g fill="#fff7ed">
+      <circle cx="240" cy="250" r="18"/>
+      <circle cx="300" cy="230" r="18"/>
+      <circle cx="360" cy="250" r="18"/>
+    </g>
+    <text x="300" y="460" font-family="sans-serif" font-size="36" fill="#92400e" text-anchor="middle">Couscous</text>
+  </g>
+</svg>
