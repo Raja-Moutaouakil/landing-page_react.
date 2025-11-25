@@ -1,6 +1,7 @@
 import React from 'react'
 import Navbar from './components/Navbar'
 import Hero from './components/Hero'
+import Footer from './components/Footer'
 
 export default function App() {
   return (
@@ -9,6 +10,7 @@ export default function App() {
       <main className="px-6 md:px-12 lg:px-24">
         <Hero />
       </main>
+      <Footer />
     </div>
   )
 }

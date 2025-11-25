@@ -85,19 +85,19 @@ export default function Hero() {
 
               <label className="block text-sm text-slate-600">Date</label>
               <div className="flex items-center gap-2">
-                <Calendar className="text-slate-400" />
+                <Calendar aria-hidden="true" className="text-slate-400" />
                 <input required value={form.date} onChange={e => setForm(f => ({ ...f, date: e.target.value }))} className="flex-1 px-3 py-2 border rounded-md" type="date" />
               </div>
 
               <label className="block text-sm text-slate-600">Time</label>
               <div className="flex items-center gap-2">
-                <Clock className="text-slate-400" />
+                <Clock aria-hidden="true" className="text-slate-400" />
                 <input required value={form.time} onChange={e => setForm(f => ({ ...f, time: e.target.value }))} className="flex-1 px-3 py-2 border rounded-md" type="time" />
               </div>
 
               <label className="block text-sm text-slate-600">Guests</label>
               <div className="flex items-center gap-2">
-                <Users className="text-slate-400" />
+                <Users aria-hidden="true" className="text-slate-400" />
                 <select value={form.guests} onChange={e => setForm(f => ({ ...f, guests: e.target.value }))} className="flex-1 px-3 py-2 border rounded-md">
                   <option>1 guest</option>
                   <option>2 guests</option>
@@ -117,11 +117,11 @@ export default function Hero() {
               <div>
                 <h4 className="font-medium">Quick info</h4>
                 <p className="text-sm text-slate-600 mt-2">Open daily · 12:00 — 23:00</p>
-                <p className="text-sm text-slate-600 mt-1">Phone: <a href="tel:+212600000000" className="text-amber-700">+212 600 000 000</a></p>
+                <p className="text-sm text-slate-600 mt-1">Phone: <a href="tel:+212600000000" aria-label="Call Dar Marrakech" title="Call Dar Marrakech" className="text-amber-700">+212 600 000 000</a></p>
                 <ul className="mt-4 space-y-2 text-sm text-slate-700">
-                  <li className="flex items-center gap-2"><Check className="text-amber-600"/> Fresh ingredients daily</li>
-                  <li className="flex items-center gap-2"><Check className="text-amber-600"/> Vegetarian options</li>
-                  <li className="flex items-center gap-2"><Check className="text-amber-600"/> Private dining available</li>
+                  <li className="flex items-center gap-2"><Check aria-hidden="true" className="text-amber-600"/> Fresh ingredients daily</li>
+                  <li className="flex items-center gap-2"><Check aria-hidden="true" className="text-amber-600"/> Vegetarian options</li>
+                  <li className="flex items-center gap-2"><Check aria-hidden="true" className="text-amber-600"/> Private dining available</li>
                 </ul>
               </div>
 
